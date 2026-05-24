@@ -1,0 +1,25 @@
+services:
+  cloud-cost-insights-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_APP_NAME: ${NEXT_PUBLIC_APP_NAME:-Cloud Cost Insights}
+        NEXT_PUBLIC_DEFAULT_CURRENCY: ${NEXT_PUBLIC_DEFAULT_CURRENCY:-EUR}
+        NEXT_PUBLIC_ENABLE_REMOTE_APIS: ${NEXT_PUBLIC_ENABLE_REMOTE_APIS:-true}
+        NEXT_PUBLIC_EXCHANGE_RATE_API_URL: ${NEXT_PUBLIC_EXCHANGE_RATE_API_URL:-https://api.exchangerate.host}
+        NEXT_PUBLIC_REST_COUNTRIES_API_URL: ${NEXT_PUBLIC_REST_COUNTRIES_API_URL:-https://restcountries.com/v3.1}
+    image: cloud-cost-insights-ui:latest
+    container_name: cloud-cost-insights-ui
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s

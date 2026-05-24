@@ -1,0 +1,110 @@
+[
+  {
+    "cca2": "US",
+    "name": { "common": "United States", "official": "United States of America" },
+    "region": "Americas",
+    "subregion": "North America",
+    "latlng": [38.0, -97.0],
+    "flag": "🇺🇸",
+    "capital": ["Washington, D.C."]
+  },
+  {
+    "cca2": "IE",
+    "name": { "common": "Ireland", "official": "Republic of Ireland" },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [53.0, -8.0],
+    "flag": "🇮🇪",
+    "capital": ["Dublin"]
+  },
+  {
+    "cca2": "GB",
+    "name": { "common": "United Kingdom", "official": "United Kingdom of Great Britain and Northern Ireland" },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [54.0, -2.0],
+    "flag": "🇬🇧",
+    "capital": ["London"]
+  },
+  {
+    "cca2": "DE",
+    "name": { "common": "Germany", "official": "Federal Republic of Germany" },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [51.0, 9.0],
+    "flag": "🇩🇪",
+    "capital": ["Berlin"]
+  },
+  {
+    "cca2": "FR",
+    "name": { "common": "France", "official": "French Republic" },
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [46.0, 2.0],
+    "flag": "🇫🇷",
+    "capital": ["Paris"]
+  },
+  {
+    "cca2": "SG",
+    "name": { "common": "Singapore", "official": "Republic of Singapore" },
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [1.3667, 103.8],
+    "flag": "🇸🇬",
+    "capital": ["Singapore"]
+  },
+  {
+    "cca2": "JP",
+    "name": { "common": "Japan", "official": "Japan" },
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "latlng": [36.0, 138.0],
+    "flag": "🇯🇵",
+    "capital": ["Tokyo"]
+  },
+  {
+    "cca2": "BR",
+    "name": { "common": "Brazil", "official": "Federative Republic of Brazil" },
+    "region": "Americas",
+    "subregion": "South America",
+    "latlng": [-10.0, -55.0],
+    "flag": "🇧🇷",
+    "capital": ["Brasília"]
+  },
+  {
+    "cca2": "AU",
+    "name": { "common": "Australia", "official": "Commonwealth of Australia" },
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "latlng": [-27.0, 133.0],
+    "flag": "🇦🇺",
+    "capital": ["Canberra"]
+  },
+  {
+    "cca2": "IN",
+    "name": { "common": "India", "official": "Republic of India" },
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [20.0, 77.0],
+    "flag": "🇮🇳",
+    "capital": ["New Delhi"]
+  },
+  {
+    "cca2": "CA",
+    "name": { "common": "Canada", "official": "Canada" },
+    "region": "Americas",
+    "subregion": "North America",
+    "latlng": [60.0, -96.0],
+    "flag": "🇨🇦",
+    "capital": ["Ottawa"]
+  },
+  {
+    "cca2": "SE",
+    "name": { "common": "Sweden", "official": "Kingdom of Sweden" },
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [62.0, 15.0],
+    "flag": "🇸🇪",
+    "capital": ["Stockholm"]
+  }
+]

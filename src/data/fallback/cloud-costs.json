@@ -1,0 +1,74 @@
+{
+  "_disclaimer": "Simulated monthly cost data for illustrative purposes only.",
+  "_period": "2025-05",
+  "_currency": "EUR",
+  "summary": {
+    "totalMonthly": 48320.50,
+    "previousMonthTotal": 45180.20,
+    "changePercent": 6.95,
+    "byProvider": {
+      "AWS": 22150.30,
+      "Azure": 15680.90,
+      "GCP": 10489.30
+    }
+  },
+  "monthly_trend": [
+    { "month": "2024-11", "AWS": 18420.10, "Azure": 13210.50, "GCP": 8950.20 },
+    { "month": "2024-12", "AWS": 19100.40, "Azure": 13890.70, "GCP": 9280.60 },
+    { "month": "2025-01", "AWS": 20250.80, "Azure": 14120.30, "GCP": 9510.40 },
+    { "month": "2025-02", "AWS": 21030.60, "Azure": 14650.20, "GCP": 9890.80 },
+    { "month": "2025-03", "AWS": 21680.90, "Azure": 15010.40, "GCP": 10180.50 },
+    { "month": "2025-04", "AWS": 21920.50, "Azure": 15290.60, "GCP": 10240.10 },
+    { "month": "2025-05", "AWS": 22150.30, "Azure": 15680.90, "GCP": 10489.30 }
+  ],
+  "by_service": [
+    { "provider": "AWS", "service": "EC2", "category": "compute", "monthlyEur": 8420.50, "previousEur": 7890.20 },
+    { "provider": "AWS", "service": "RDS", "category": "database", "monthlyEur": 4210.80, "previousEur": 4050.60 },
+    { "provider": "AWS", "service": "S3", "category": "storage", "monthlyEur": 2180.40, "previousEur": 2010.30 },
+    { "provider": "AWS", "service": "CloudFront", "category": "network", "monthlyEur": 1820.60, "previousEur": 1750.40 },
+    { "provider": "AWS", "service": "Lambda", "category": "serverless", "monthlyEur": 980.20, "previousEur": 920.10 },
+    { "provider": "AWS", "service": "EKS", "category": "compute", "monthlyEur": 2340.10, "previousEur": 2180.50 },
+    { "provider": "AWS", "service": "ElastiCache", "category": "database", "monthlyEur": 890.40, "previousEur": 850.20 },
+    { "provider": "AWS", "service": "SageMaker", "category": "ai", "monthlyEur": 1308.30, "previousEur": 238.90 },
+
+    { "provider": "Azure", "service": "Virtual Machines", "category": "compute", "monthlyEur": 5820.30, "previousEur": 5480.20 },
+    { "provider": "Azure", "service": "Azure SQL", "category": "database", "monthlyEur": 3210.60, "previousEur": 3080.40 },
+    { "provider": "Azure", "service": "Blob Storage", "category": "storage", "monthlyEur": 1890.40, "previousEur": 1780.60 },
+    { "provider": "Azure", "service": "CDN", "category": "network", "monthlyEur": 1420.80, "previousEur": 1350.20 },
+    { "provider": "Azure", "service": "Azure Functions", "category": "serverless", "monthlyEur": 760.40, "previousEur": 720.80 },
+    { "provider": "Azure", "service": "AKS", "category": "compute", "monthlyEur": 1980.20, "previousEur": 1850.40 },
+    { "provider": "Azure", "service": "Azure ML", "category": "ai", "monthlyEur": 598.20, "previousEur": 48.20 },
+
+    { "provider": "GCP", "service": "Compute Engine", "category": "compute", "monthlyEur": 3820.40, "previousEur": 3620.10 },
+    { "provider": "GCP", "service": "Cloud SQL", "category": "database", "monthlyEur": 2180.60, "previousEur": 2080.30 },
+    { "provider": "GCP", "service": "Cloud Storage", "category": "storage", "monthlyEur": 1240.80, "previousEur": 1180.50 },
+    { "provider": "GCP", "service": "Cloud CDN", "category": "network", "monthlyEur": 980.20, "previousEur": 940.80 },
+    { "provider": "GCP", "service": "Cloud Functions", "category": "serverless", "monthlyEur": 540.60, "previousEur": 510.40 },
+    { "provider": "GCP", "service": "GKE", "category": "compute", "monthlyEur": 1450.20, "previousEur": 1380.90 },
+    { "provider": "GCP", "service": "Vertex AI", "category": "ai", "monthlyEur": 276.50, "previousEur": 47.30 }
+  ],
+  "by_region": [
+    { "provider": "AWS", "region": "us-east-1", "monthlyEur": 9820.40 },
+    { "provider": "AWS", "region": "eu-west-1", "monthlyEur": 6840.20 },
+    { "provider": "AWS", "region": "eu-central-1", "monthlyEur": 3280.10 },
+    { "provider": "AWS", "region": "ap-southeast-1", "monthlyEur": 2209.60 },
+
+    { "provider": "Azure", "region": "westeurope", "monthlyEur": 7210.80 },
+    { "provider": "Azure", "region": "eastus", "monthlyEur": 5420.30 },
+    { "provider": "Azure", "region": "germanywestcentral", "monthlyEur": 3049.80 },
+
+    { "provider": "GCP", "region": "europe-west1", "monthlyEur": 4820.10 },
+    { "provider": "GCP", "region": "us-central1", "monthlyEur": 3960.40 },
+    { "provider": "GCP", "region": "europe-west3", "monthlyEur": 1708.80 }
+  ],
+  "by_category": [
+    { "category": "compute", "monthlyEur": 23831.50, "percent": 49.3 },
+    { "category": "database", "monthlyEur": 10491.40, "percent": 21.7 },
+    { "category": "storage", "monthlyEur": 5311.60, "percent": 11.0 },
+    { "category": "network", "monthlyEur": 4221.60, "percent": 8.7 },
+    { "category": "ai", "monthlyEur": 2183.00, "percent": 4.5 },
+    { "category": "serverless", "monthlyEur": 2281.20, "percent": 4.7 },
+    { "category": "monitoring", "monthlyEur": 0, "percent": 0 },
+    { "category": "security", "monthlyEur": 0, "percent": 0 }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "_disclaimer": "Simulated unit pricing for illustrative purposes only. Not official provider pricing.",
+  "_updated": "2025-05-01",
+  "_unit_notes": {
+    "compute": "USD per vCPU-hour",
+    "memory": "USD per GB-hour",
+    "storage": "USD per GB-month",
+    "egress": "USD per GB",
+    "database": "USD per vCPU-hour",
+    "requests": "USD per million requests"
+  },
+  "AWS": {
+    "compute": {
+      "standard": {
+        "cpu_per_hour": 0.048,
+        "memory_gb_per_hour": 0.006,
+        "description": "General purpose (m5 equivalent)"
+      },
+      "compute_optimized": {
+        "cpu_per_hour": 0.053,
+        "memory_gb_per_hour": 0.005,
+        "description": "Compute optimized (c5 equivalent)"
+      },
+      "memory_optimized": {
+        "cpu_per_hour": 0.042,
+        "memory_gb_per_hour": 0.009,
+        "description": "Memory optimized (r5 equivalent)"
+      }
+    },
+    "storage": {
+      "object": {
+        "gb_per_month": 0.023,
+        "put_per_thousand": 0.005,
+        "get_per_thousand": 0.0004,
+        "description": "S3 Standard"
+      },
+      "block_ssd": {
+        "gb_per_month": 0.1,
+        "iops_per_month": 0.065,
+        "description": "EBS gp3"
+      },
+      "block_hdd": {
+        "gb_per_month": 0.045,
+        "description": "EBS sc1"
+      }
+    },
+    "database": {
+      "relational": {
+        "cpu_per_hour": 0.068,
+        "storage_gb_per_month": 0.115,
+        "description": "RDS MySQL/PostgreSQL (db.m5)"
+      },
+      "nosql": {
+        "wcu_per_hour": 0.00065,
+        "rcu_per_hour": 0.00013,
+        "storage_gb_per_month": 0.25,
+        "description": "DynamoDB on-demand"
+      },
+      "cache": {
+        "node_per_hour": 0.034,
+        "description": "ElastiCache Redis (cache.m5.large)"
+      }
+    },
+    "network": {
+      "egress_internet_gb": 0.09,
+      "egress_region_gb": 0.02,
+      "cdn_gb": 0.0085,
+      "load_balancer_per_hour": 0.008,
+      "nat_gateway_per_hour": 0.045
+    },
+    "serverless": {
+      "functions_per_million_requests": 0.2,
+      "functions_gb_second": 0.0000166667
+    },
+    "region_multipliers": {
+      "us-east-1": 1.0,
+      "us-east-2": 1.0,
+      "us-west-1": 1.06,
+      "us-west-2": 1.0,
+      "eu-west-1": 1.08,
+      "eu-west-2": 1.10,
+      "eu-central-1": 1.09,
+      "ap-southeast-1": 1.15,
+      "ap-northeast-1": 1.18,
+      "sa-east-1": 1.22
+    }
+  },
+  "Azure": {
+    "compute": {
+      "standard": {
+        "cpu_per_hour": 0.046,
+        "memory_gb_per_hour": 0.0058,
+        "description": "General purpose (D-series v4)"
+      },
+      "compute_optimized": {
+        "cpu_per_hour": 0.051,
+        "memory_gb_per_hour": 0.0048,
+        "description": "Compute optimized (F-series)"
+      },
+      "memory_optimized": {
+        "cpu_per_hour": 0.040,
+        "memory_gb_per_hour": 0.0088,
+        "description": "Memory optimized (E-series)"
+      }
+    },
+    "storage": {
+      "object": {
+        "gb_per_month": 0.02,
+        "operations_per_ten_thousand": 0.004,
+        "description": "Blob Storage (Hot)"
+      },
+      "block_ssd": {
+        "gb_per_month": 0.095,
+        "description": "Premium SSD (P-series equivalent)"
+      },
+      "block_hdd": {
+        "gb_per_month": 0.04,
+        "description": "Standard HDD"
+      }
+    },
+    "database": {
+      "relational": {
+        "cpu_per_hour": 0.065,
+        "storage_gb_per_month": 0.115,
+        "description": "Azure SQL (General Purpose)"
+      },
+      "nosql": {
+        "ru_per_hour": 0.008,
+        "storage_gb_per_month": 0.25,
+        "description": "Cosmos DB (serverless)"
+      },
+      "cache": {
+        "node_per_hour": 0.032,
+        "description": "Azure Cache for Redis (C1)"
+      }
+    },
+    "network": {
+      "egress_internet_gb": 0.087,
+      "egress_region_gb": 0.02,
+      "cdn_gb": 0.0087,
+      "load_balancer_per_hour": 0.0075,
+      "nat_gateway_per_hour": 0.044
+    },
+    "serverless": {
+      "functions_per_million_requests": 0.2,
+      "functions_gb_second": 0.000016
+    },
+    "region_multipliers": {
+      "eastus": 1.0,
+      "eastus2": 1.0,
+      "westus": 1.05,
+      "westus2": 1.02,
+      "westeurope": 1.08,
+      "northeurope": 1.07,
+      "germanywestcentral": 1.09,
+      "southeastasia": 1.14,
+      "japaneast": 1.17,
+      "brazilsouth": 1.21
+    }
+  },
+  "GCP": {
+    "compute": {
+      "standard": {
+        "cpu_per_hour": 0.0475,
+        "memory_gb_per_hour": 0.00638,
+        "description": "General purpose (n2-standard)"
+      },
+      "compute_optimized": {
+        "cpu_per_hour": 0.0525,
+        "memory_gb_per_hour": 0.0052,
+        "description": "Compute optimized (c2-standard)"
+      },
+      "memory_optimized": {
+        "cpu_per_hour": 0.0415,
+        "memory_gb_per_hour": 0.009,
+        "description": "Memory optimized (m2-megamem)"
+      }
+    },
+    "storage": {
+      "object": {
+        "gb_per_month": 0.02,
+        "class_a_per_ten_thousand": 0.05,
+        "class_b_per_ten_thousand": 0.004,
+        "description": "Cloud Storage (Standard)"
+      },
+      "block_ssd": {
+        "gb_per_month": 0.17,
+        "description": "Persistent Disk SSD"
+      },
+      "block_hdd": {
+        "gb_per_month": 0.04,
+        "description": "Persistent Disk Standard"
+      }
+    },
+    "database": {
+      "relational": {
+        "cpu_per_hour": 0.0615,
+        "storage_gb_per_month": 0.17,
+        "description": "Cloud SQL (PostgreSQL, db-n1-standard)"
+      },
+      "nosql": {
+        "read_per_million": 0.06,
+        "write_per_million": 0.18,
+        "storage_gb_per_month": 0.18,
+        "description": "Firestore (native mode)"
+      },
+      "cache": {
+        "node_per_hour": 0.033,
+        "description": "Memorystore Redis (M1 Basic)"
+      }
+    },
+    "network": {
+      "egress_internet_gb": 0.085,
+      "egress_region_gb": 0.01,
+      "cdn_gb": 0.0075,
+      "load_balancer_per_hour": 0.008,
+      "nat_gateway_per_hour": 0.044
+    },
+    "serverless": {
+      "functions_per_million_requests": 0.4,
+      "functions_gb_second": 0.0000025
+    },
+    "region_multipliers": {
+      "us-central1": 1.0,
+      "us-east1": 1.0,
+      "us-west1": 1.0,
+      "us-west2": 1.06,
+      "europe-west1": 1.08,
+      "europe-west2": 1.11,
+      "europe-west3": 1.1,
+      "asia-southeast1": 1.13,
+      "asia-northeast1": 1.19,
+      "southamerica-east1": 1.23
+    }
+  }
+}

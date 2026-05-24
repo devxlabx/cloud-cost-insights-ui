@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -------------------------------------------------------------------------
+   CSS Custom Properties — Light theme (default)
+   Naming convention matches shadcn/ui so all generic UI components work
+   without any modification.
+   Author: Yassim BEN HADDOU
+   ---------------------------------------------------------------------- */
+
+@layer base {
+  :root {
+    /* ---- Backgrounds ---- */
+    --background: 0 0% 100%;
+    --foreground: 224 71.4% 4.1%;
+
+    /* ---- Card ---- */
+    --card: 0 0% 100%;
+    --card-foreground: 224 71.4% 4.1%;
+
+    /* ---- Popover ---- */
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71.4% 4.1%;
+
+    /* ---- Primary — indigo-600 ---- */
+    --primary: 238 83% 66%;
+    --primary-foreground: 210 20% 98%;
+
+    /* ---- Secondary ---- */
+    --secondary: 220 14.3% 95.9%;
+    --secondary-foreground: 220.9 39.3% 11%;
+
+    /* ---- Muted ---- */
+    --muted: 220 14.3% 95.9%;
+    --muted-foreground: 220 8.9% 46.1%;
+
+    /* ---- Accent ---- */
+    --accent: 220 14.3% 95.9%;
+    --accent-foreground: 220.9 39.3% 11%;
+
+    /* ---- Destructive ---- */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 20% 98%;
+
+    /* ---- Borders & inputs ---- */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 238 83% 66%;
+
+    /* ---- Border radius ---- */
+    --radius: 0.5rem;
+
+    /* ---- Chart palette ---- */
+    --chart-1: 238 83% 66%;   /* indigo   */
+    --chart-2: 160 60% 45%;   /* emerald  */
+    --chart-3: 45 93% 58%;    /* amber    */
+    --chart-4: 0 72% 51%;     /* red      */
+    --chart-5: 270 70% 65%;   /* violet   */
+
+    /* ---- Sidebar ---- */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 238 83% 66%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 238 83% 66%;
+  }
+
+  /* -------------------------------------------------------------------------
+     Dark theme — activated by the "dark" class on <html>
+     ---------------------------------------------------------------------- */
+  .dark {
+    --background: 224 71.4% 4.1%;
+    --foreground: 210 20% 98%;
+
+    --card: 224 71.4% 6%;
+    --card-foreground: 210 20% 98%;
+
+    --popover: 224 71.4% 6%;
+    --popover-foreground: 210 20% 98%;
+
+    --primary: 238 83% 66%;
+    --primary-foreground: 210 20% 98%;
+
+    --secondary: 215 27.9% 16.9%;
+    --secondary-foreground: 210 20% 98%;
+
+    --muted: 215 27.9% 16.9%;
+    --muted-foreground: 217.9 10.6% 64.9%;
+
+    --accent: 215 27.9% 16.9%;
+    --accent-foreground: 210 20% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 20% 98%;
+
+    --border: 215 27.9% 16.9%;
+    --input: 215 27.9% 16.9%;
+    --ring: 238 83% 66%;
+
+    --chart-1: 238 83% 70%;
+    --chart-2: 160 70% 55%;
+    --chart-3: 45 100% 65%;
+    --chart-4: 0 72% 62%;
+    --chart-5: 270 75% 72%;
+
+    --sidebar-background: 224 71.4% 5%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 238 83% 66%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 238 83% 66%;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Base resets
+   ---------------------------------------------------------------------- */
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Smooth scrolling — but only when the user is OK with motion */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  /* Focus ring improvements — visible for keyboard users, hidden for mouse */
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Typography utilities
+   ---------------------------------------------------------------------- */
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .font-mono-numbers {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Scrollbar styling (Webkit only — gracefully degrades)
+   ---------------------------------------------------------------------- */
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--border));
+    border-radius: 3px;
+  }
+}
